@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Output files — don't commit generated contacts
+*.xlsx
+*.csv
+
+# Sample cards (images can be large; add your own)
+sample_cards/
+cards/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# EasyOCR model cache (large files, re-downloaded automatically)
+.EasyOCR/
